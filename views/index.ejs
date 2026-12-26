@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -12,22 +13,36 @@
     <aside>
       <h1>PageTalk</h1>
       <p>Upload a document and ask it anything.</p>
+
+      <button type="button" id="newChat">+ New Chat</button>
+
+      <div class="history-section">
+        <h3>Chat History</h3>
+        <div id="history">
+          <p>No previous chats yet.</p>
+        </div>
+      </div>
+
       <label class="drop" id="drop">
         <input type="file" id="file" accept=".pdf,.txt">
         <span id="fileName">Choose a PDF or TXT (up to 5 MB)</span>
       </label>
+
       <p id="status" role="status"></p>
     </aside>
+
     <section>
       <div id="chat" aria-live="polite">
         <div class="msg bot">Hi! Add a document, then ask me a question about it.</div>
       </div>
+
       <div class="composer">
         <input id="question" aria-label="Your question" placeholder="What is this document about?" maxlength="500" disabled>
         <button id="send" disabled>Ask</button>
       </div>
     </section>
   </main>
+
   <script src="/app.js"></script>
 </body>
 </html>

@@ -18,3 +18,80 @@ details{margin-top:8px;font-size:.85rem}
 button{padding:0 28px;font:700 1.1rem 'Baloo 2',cursive;color:#fff;background:var(--rose);border:0;border-radius:30px;cursor:pointer}
 button:disabled{opacity:.45;cursor:default}
 @media(max-width:700px){main{grid-template-columns:1fr;grid-template-rows:auto 1fr;height:94vh}aside{padding:16px}aside>p:first-of-type{display:none}.drop{margin-top:8px;padding:12px}}
+
+
+/* Chat history sidebar */
+aside {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+#newChat {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 18px;
+  padding: 8px 14px;
+  color: var(--ink);
+  background: #ffffffbb;
+  border: 1px solid #ffffff;
+  border-radius: 14px;
+  font: 700 1rem 'Nunito', sans-serif;
+  cursor: pointer;
+}
+
+#newChat:hover {
+  background: var(--white);
+}
+
+.history-section {
+  margin-top: 22px;
+  flex: 1;
+  min-height: 100px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.history-section h3 {
+  margin: 0 0 10px;
+  font: 700 1rem 'Nunito', sans-serif;
+}
+
+#history {
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+#history p {
+  font-size: .9rem;
+}
+
+.history-item {
+  width: 100%;
+  padding: 10px 12px;
+  text-align: left;
+  color: var(--ink);
+  background: #ffffff88;
+  border: 1px solid #ffffff88;
+  border-radius: 12px;
+  font: 400 .9rem 'Nunito', sans-serif;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.history-item:hover,
+.history-item.active {
+  background: var(--white);
+  border-color: var(--rose);
+}
+
+@media(max-width:700px) {
+  .history-section {
+    max-height: 130px;
+  }
+}
